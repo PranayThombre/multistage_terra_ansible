@@ -1,3 +1,4 @@
+
 ---
 - name: Install Nginx
   become: yes
@@ -6,15 +7,19 @@
     state: present
     update_cache: yes
 
-- name: Copy index.html
+- name: Copy environment-specific website
   become: yes
   ansible.builtin.copy:
-    src: index-{{ env }}.html   
+    src: "index-{{ env }}.html"
     dest: /var/www/html/index.html
+    owner: root
+    group: root
     mode: '0644'
 
-- name: Restart nginx
+- name: Ensure Nginx is running and enabled
   become: yes
   ansible.builtin.service:
     name: nginx
-    state: restarted
+    state: started
+    enabled: yes
+
