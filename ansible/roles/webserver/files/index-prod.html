@@ -1,56 +1,195 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pravesh Sudha – Portfolio</title>
-  <style>
-    body {
-      font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(to right, #141E30, #243B55);
-      color: #f2f2f2;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      margin: 0;
-    }
-    img {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      border: 3px solid #00ADB5;
-      margin-bottom: 20px;
-    }
-    h1 { margin: 10px 0; font-size: 2em; }
-    h2 { color: #00ADB5; }
-    ul { list-style: none; padding: 0; }
-    li { margin: 5px 0; }
-    a { color: #00ADB5; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Production Environment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #ffffff;
+            background: linear-gradient(
+                135deg,
+                #020617,
+                #0f172a,
+                #064e3b
+            );
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            padding: 55px 40px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 24px;
+            backdrop-filter: blur(18px);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+        }
+
+        .icon {
+            font-size: 55px;
+            margin-bottom: 22px;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            margin-bottom: 30px;
+            border-radius: 30px;
+            background: rgba(34, 197, 94, 0.12);
+            color: #4ade80;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            border: 1px solid rgba(74, 222, 128, 0.25);
+        }
+
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #22c55e;
+            box-shadow: 0 0 12px #22c55e;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+                box-shadow: 0 0 12px #22c55e;
+            }
+            50% {
+                opacity: 0.5;
+                box-shadow: 0 0 3px #22c55e;
+            }
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 48px);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #4ade80, #2dd4bf);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .description {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .highlight {
+            color: #4ade80;
+            font-weight: 600;
+        }
+
+        .info-box {
+            margin-top: 30px;
+            padding: 22px;
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+        }
+
+        .info-box h3 {
+            color: #86efac;
+            margin-bottom: 12px;
+            font-size: 17px;
+        }
+
+        .info-box p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.12);
+            margin: 30px 0 20px;
+        }
+
+        .footer {
+            color: #64748b;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 22px;
+            }
+
+            .description {
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <img src="https://avatars.githubusercontent.com/u/88569706?v=4" alt="Pravesh Sudha">
-  <h1>Pravesh Sudha</h1>
-  <h2>DevOps Engineer | AWS Community Builder</h2>
-  <p>Skilled in Terraform, Ansible, AWS, Docker, Kubernetes, and CI/CD.</p>
 
-  <h3>Certifications & Achievements</h3>
-  <ul>
-    <li>AWS Certified Solutions Architect – Associate</li>
-    <li>Published DevOps Blogs (20K+ Views on Hashnode & Medium)</li>
-    <li>Open Source Contributor to Kestra, Portia AI & Cognee AI</li>
-    <li>Freelance DevOps Engineer on Fiverr</li>
-  </ul>
+    <div class="container">
 
-  <h3>Connect with Me</h3>
-  <ul>
-    <li><a href="https://www.linkedin.com/in/pravesh-sudha/">LinkedIn</a></li>
-    <li><a href="https://x.com/praveshstwt">Twitter (X)</a></li>
-    <li><a href="https://www.youtube.com/@pravesh-sudha">YouTube</a></li>
-    <li><a href="https://blog.praveshsudha.com">Blog</a></li>
-  </ul>
+        <div class="icon">🌐</div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            PRODUCTION ENVIRONMENT LIVE
+        </div>
+
+        <h1>Production Environment</h1>
+
+        <p class="description">
+            Welcome to the <span class="highlight">
+            Production Environment</span>.
+            The application is deployed and running
+            in its production environment.
+        </p>
+
+        <p class="description">
+            Delivering reliability, performance,
+            and a seamless experience.
+        </p>
+
+        <div class="info-box">
+            <h3>✓ Application Status: Active</h3>
+            <p>
+                Production deployment is active.
+                All systems are configured to deliver
+                a stable and reliable experience.
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer">
+            © 2026 | Production Environment
+            <br><br>
+            Engineered for Performance & Reliability
+        </div>
+
+    </div>
+
 </body>
 </html>

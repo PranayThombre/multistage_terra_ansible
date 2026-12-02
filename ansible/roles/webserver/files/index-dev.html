@@ -1,17 +1,146 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Dev Environment</title>
-  <style>
-    body { background-color: #f0f0f0; color: #333; font-family: 'Courier New', monospace; text-align: center; margin-top: 100px; }
-    h1 { color: #ff6600; }
-    p { font-size: 18px; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Environment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #ffffff;
+            background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 55px 35px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 24px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 18px;
+            margin-bottom: 28px;
+            border-radius: 30px;
+            background: rgba(34, 197, 94, 0.12);
+            color: #4ade80;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .status-dot {
+            width: 9px;
+            height: 9px;
+            background: #4ade80;
+            border-radius: 50%;
+            box-shadow: 0 0 12px #4ade80;
+        }
+
+        h1 {
+            font-size: clamp(32px, 7vw, 48px);
+            font-weight: 800;
+            margin-bottom: 18px;
+            background: linear-gradient(90deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .description {
+            color: #cbd5e1;
+            font-size: 17px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .highlight {
+            color: #93c5fd;
+            font-weight: 600;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.15);
+            margin: 25px 0;
+        }
+
+        .footer {
+            color: #94a3b8;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        .icon {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 22px;
+            }
+
+            .description {
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <h1>👨‍💻 Dev Environment</h1>
-  <p>This is the development version of Pravesh's Portfolio.</p>
-  <p>Constantly evolving. Debugging in progress.</p>
+
+    <div class="container">
+
+        <div class="icon">🚀</div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            DEVELOPMENT MODE ACTIVE
+        </div>
+
+        <h1>Dev Environment</h1>
+
+        <p class="description">
+            Welcome to the <span class="highlight">Development Environment</span>.
+            This platform is currently under development,
+            with new improvements and updates being implemented.
+        </p>
+
+        <p class="description">
+            <span class="highlight">Building. Testing. Improving.</span><br>
+            Great things are in progress!
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="footer">
+            © 2026 | Development Environment
+            <br><br>
+            Crafted with ❤️ and Code
+        </div>
+
+    </div>
+
 </body>
 </html>

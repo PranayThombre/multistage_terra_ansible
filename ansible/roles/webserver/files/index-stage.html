@@ -1,17 +1,195 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Staging Environment</title>
-  <style>
-    body { background: linear-gradient(135deg, #74ABE2, #5563DE); color: white; font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
-    h1 { font-size: 48px; margin-bottom: 20px; }
-    p { font-size: 20px; opacity: 0.9; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staging Environment</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #ffffff;
+            background: linear-gradient(
+                135deg,
+                #0f172a,
+                #312e81,
+                #581c87
+            );
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            padding: 55px 40px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 24px;
+            backdrop-filter: blur(18px);
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+        }
+
+        .icon {
+            font-size: 55px;
+            margin-bottom: 22px;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            margin-bottom: 30px;
+            border-radius: 30px;
+            background: rgba(250, 204, 21, 0.12);
+            color: #fde047;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            border: 1px solid rgba(250, 204, 21, 0.25);
+        }
+
+        .status-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #facc15;
+            box-shadow: 0 0 12px #facc15;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+                box-shadow: 0 0 12px #facc15;
+            }
+            50% {
+                opacity: 0.5;
+                box-shadow: 0 0 3px #facc15;
+            }
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 48px);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #a5b4fc, #e879f9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .description {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e2e8f0;
+            margin-bottom: 20px;
+        }
+
+        .highlight {
+            color: #c4b5fd;
+            font-weight: 600;
+        }
+
+        .info-box {
+            margin-top: 30px;
+            padding: 22px;
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+        }
+
+        .info-box h3 {
+            color: #c4b5fd;
+            margin-bottom: 12px;
+            font-size: 17px;
+        }
+
+        .info-box p {
+            color: #cbd5e1;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.12);
+            margin: 30px 0 20px;
+        }
+
+        .footer {
+            color: #a1a1aa;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 40px 22px;
+            }
+
+            .description {
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <h1>🧪 Staging Environment</h1>
-  <p>Welcome to the staging version of Pravesh's Portfolio.</p>
-  <p>Testing, reviewing, refining...</p>
+
+    <div class="container">
+
+        <div class="icon">🧪</div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            STAGING ENVIRONMENT ACTIVE
+        </div>
+
+        <h1>Staging Environment</h1>
+
+        <p class="description">
+            Welcome to the <span class="highlight">
+            Staging Environment</span>.
+            This environment is used to validate
+            application updates before production deployment.
+        </p>
+
+        <p class="description">
+            Testing. Reviewing. Refining.
+            Preparing for a reliable release!
+        </p>
+
+        <div class="info-box">
+            <h3>⚙ Pre-Production Testing</h3>
+            <p>
+                New features, application changes,
+                and deployment updates are tested
+                and reviewed before going live.
+            </p>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer">
+            © 2026 | Staging Environment
+            <br><br>
+            Quality First. Deploy with Confidence.
+        </div>
+
+    </div>
+
 </body>
 </html>
