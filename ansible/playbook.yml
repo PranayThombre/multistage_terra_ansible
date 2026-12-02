@@ -1,6 +1,6 @@
 ---
 - name: Configure web servers
   hosts: all
-  become: yes
+  become: true
   roles:
     - webserver

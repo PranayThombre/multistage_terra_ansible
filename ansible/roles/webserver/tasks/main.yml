@@ -1,14 +1,14 @@
 
 ---
 - name: Install Nginx
-  become: yes
+  become: true
   ansible.builtin.apt:
     name: nginx
     state: present
     update_cache: yes
 
 - name: Copy environment-specific website
-  become: yes
+  become: true
   ansible.builtin.copy:
     src: "index-{{ env }}.html"
     dest: /var/www/html/index.html
@@ -17,7 +17,7 @@
     mode: '0644'
 
 - name: Ensure Nginx is running and enabled
-  become: yes
+  become: true
   ansible.builtin.service:
     name: nginx
     state: started
