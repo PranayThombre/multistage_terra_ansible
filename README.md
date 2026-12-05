@@ -399,9 +399,15 @@ You should see the corresponding environment-specific web pages.
 
 ---
 <p align="center">
-  <img src="screenshots/08-development-environment.png" width="30%">
-  <img src="screenshots/09-staging-environment.png" width="30%">
-  <img src="screenshots/10-production-environment.png" width="30%">
+  <img src="./screenshots/08-development-environment.png" width="100%">
+</p>
+
+<p align="center">
+  <img src="./screenshots/09-staging-environment.png" width="100%">
+</p>
+
+<p align="center">
+  <img src="./screenshots/10-production-environment.png" width="100%">
 </p>
 
 ## ⚡ One-Click Deployment
