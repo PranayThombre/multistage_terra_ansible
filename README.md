@@ -398,6 +398,11 @@ You should see the corresponding environment-specific web pages.
 **Note:** These URLs require the EC2 security group and Nginx configuration to allow HTTP traffic.
 
 ---
+<p align="center">
+  <img src="screenshots/08-development-environment.png" width="30%">
+  <img src="screenshots/09-staging-environment.png" width="30%">
+  <img src="screenshots/10-production-environment.png" width="30%">
+</p>
 
 ## ⚡ One-Click Deployment
 
